@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopFlow</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; color: #111; background: #fff; }
+    label { display: block; margin-top: .75rem; }
+    input, button { font: inherit; padding: .4rem; }
+    .hint { color: #bbb; } /* Seeded defect DEF-002: contrast is too low. */
+  </style>
+</head>
+<body>
+  <main>
+    <h1>ShopFlow</h1>
+
+    <section id="login-section" aria-labelledby="login-title">
+      <h2 id="login-title">Sign in</h2>
+      <p class="hint">Use your demo account.</p>
+      <form id="login-form">
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <p><button type="submit">Sign in</button></p>
+      </form>
+    </section>
+
+    <section id="shop-section" aria-labelledby="shop-title" hidden>
+      <h2 id="shop-title">Products</h2>
+      <ul id="products"></ul>
+    </section>
+
+    <p id="message" role="status"></p>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
